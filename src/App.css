@@ -1,0 +1,398 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+.app {
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #000;
+  border-bottom: 1px solid #1f1f1f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 48px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #c084fc;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+.hero {
+  min-height: calc(100vh - 84px);
+  display: flex;
+  background: #000;
+}
+
+.hero-left {
+  width: 55%;
+  padding: 80px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #000;
+  position: relative;
+  z-index: 2;
+}
+
+.portfolio-label {
+  color: #f2c400;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.hero-left h1 {
+  font-size: 76px;
+  line-height: 1.05;
+  margin: 0 0 20px 0;
+  color: #fff;
+  max-width: 700px;
+}
+
+.subtitle {
+  font-size: 32px;
+  color: #e4e4e4;
+  margin: 0 0 20px 0;
+  max-width: 800px;
+  line-height: 1.35;
+}
+
+.intro {
+  font-size: 20px;
+  color: #cfcfcf;
+  max-width: 760px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.skill {
+  border: 1px solid #444;
+  border-radius: 999px;
+  padding: 12px 20px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 17px;
+  transition: 0.2s ease;
+}
+
+.primary-btn {
+  background: #f2c400;
+  color: #000;
+}
+
+.primary-btn:hover {
+  background: #ffd84a;
+}
+
+.secondary-btn {
+  border: 1px solid #666;
+  color: #fff;
+  background: transparent;
+}
+
+.secondary-btn:hover {
+  background: #111;
+}
+
+.hero-right {
+  width: 45%;
+  position: relative;
+  overflow: hidden;
+  min-height: 700px;
+  background: #000;
+}
+
+.yellow-shape {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  /* NEW: 3D Metallic Gradient instead of flat yellow */
+  background: linear-gradient(135deg, #ffea80 0%, #f2c400 40%, #c9a200 80%, #8c7100 100%);
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.image-card {
+  position: absolute;
+  top: 50%;
+  left: 52%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 320px;
+  height: 420px;
+  border-radius: 24px;
+  overflow: hidden;
+  /* NEW: Added a golden glow shadow to make it pop */
+  box-shadow: 0 25px 60px rgba(242, 196, 0, 0.15), 0 0 40px rgba(0,0,0,0.8);
+  border: 2px solid rgba(242, 196, 0, 0.4);
+  background: #111;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section {
+  padding: 90px 70px;
+  border-top: 1px solid #1f1f1f;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-size: 46px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.section p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #d4d4d4;
+  max-width: 1100px;
+}
+
+.section-intro {
+  margin-bottom: 30px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #0c0c0c;
+  border: 1px solid #232323;
+  border-radius: 18px;
+  padding: 24px;
+  /* NEW: Soft hover effect on cards */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(242, 196, 0, 0.08);
+  border-color: #444;
+}
+
+.card-image {
+  height: 200px;
+  border-radius: 14px;
+  border: 1px dashed #444;
+  background: #111;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  text-align: center;
+  padding: 20px;
+}
+
+.card-type {
+  color: #f2c400 !important;
+  font-size: 14px !important;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  font-size: 28px;
+  margin: 0 0 12px 0;
+}
+
+.card p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.reflection-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.reflection-box {
+  background: #0c0c0c;
+  border: 1px solid #232323;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.reflection-box h3 {
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.linkedin-btn {
+  margin-top: 20px;
+}
+
+.interest-box {
+  height: 180px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f2c400, #7c3aed);
+  margin-bottom: 20px;
+}
+
+.contact-section {
+  text-align: center;
+  padding-bottom: 100px;
+}
+
+.center-buttons {
+  justify-content: center;
+  margin-top: 24px;
+}
+
+@media (max-width: 1100px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+  }
+
+  .hero-right {
+    min-height: 500px;
+  }
+
+  .yellow-shape {
+    clip-path: none;
+  }
+
+  .image-card {
+    width: 280px;
+    height: 360px;
+  }
+
+  .card-grid,
+  .reflection-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 18px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .hero-left,
+  .section {
+    padding: 50px 20px;
+  }
+
+  .hero-left h1 {
+    font-size: 46px;
+  }
+
+  .subtitle {
+    font-size: 24px;
+  }
+
+  .intro,
+  .section p,
+  .card p {
+    font-size: 17px;
+  }
+
+  .section h2 {
+    font-size: 34px;
+  }
+
+  .skill {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+
+  .image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+}
